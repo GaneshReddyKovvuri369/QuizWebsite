@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Dynamic Quiz — Timer & Analysis</title>
+
+    <!-- Tailwind (dev) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js for charts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body
+    class="bg-gray-900 text-white min-h-screen flex items-center justify-center p-6"
+  >
+    <div class="w-full max-w-4xl mx-auto">
+      <!-- START -->
+      <div
+        id="screen-start"
+        class="bg-gray-800 p-8 rounded-2xl shadow-2xl text-center"
+      >
+        <h1 class="text-3xl font-bold mb-2 text-blue-400">
+          Dynamic Quiz — Timer & Analysis
+        </h1>
+        <p class="text-sm text-gray-300 mb-4">
+          Pick category & difficulty, set time per question and start.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4">
+          <div>
+            <label class="block text-sm text-gray-400 mb-1">Category</label>
+            <select
+              id="category"
+              class="w-full p-2 bg-gray-700 rounded"
+            ></select>
+          </div>
+
+          <div>
+            <label class="block text-sm text-gray-400 mb-1">Difficulty</label>
+            <select id="difficulty" class="w-full p-2 bg-gray-700 rounded">
+              <option value="easy">Easy</option>
+              <option value="medium" selected>Medium</option>
+              <option value="hard">Hard</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-sm text-gray-400 mb-1"
+              >Default time (s)</label
+            >
+            <input
+              id="defaultTime"
+              type="number"
+              value="15"
+              min="5"
+              class="w-full p-2 bg-gray-700 rounded"
+            />
+          </div>
+        </div>
+
+        <div class="flex gap-3 justify-center">
+          <button
+            id="loadAllBtn"
+            class="px-4 py-2 border rounded bg-transparent"
+          >
+            Load All
+          </button>
+          <button id="start-btn" class="bg-blue-600 px-4 py-2 rounded">
+            Start Quiz
+          </button>
+        </div>
+      </div>
+
+      <!-- QUIZ -->
+      <div
+        id="screen-quiz"
+        class="hidden bg-gray-800 p-6 rounded-2xl shadow-2xl mt-6"
+      >
+        <div class="flex justify-between items-start mb-4">
+          <div>
+            <div id="metaInfo" class="text-sm text-gray-300"></div>
+            <div id="question-counter" class="text-lg mt-1"></div>
+          </div>
+
+          <div class="text-right">
+            <div id="timer-display" class="text-2xl font-bold text-red-400">
+              0s
+            </div>
+            <div class="w-48 bg-gray-700 rounded-full h-2.5 mt-2">
+              <div
+                id="timer-bar"
+                class="bg-red-500 h-2.5 rounded-full timer-bar"
+                style="width: 100%"
+              ></div>
+            </div>
+          </div>
+        </div>
+
+        <h2
+          id="question-text"
+          class="text-2xl font-semibold mb-4 min-h-[72px]"
+        ></h2>
+
+        <div id="answer-options" class="space-y-3 mb-4"></div>
+
+        <div class="flex justify-between items-center">
+          <div class="flex gap-2">
+            <button id="prevBtn" class="px-3 py-2 bg-gray-700 rounded" disabled>
+              Previous
+            </button>
+            <button id="nextBtn" class="px-3 py-2 bg-gray-700 rounded" disabled>
+              Next
+            </button>
+          </div>
+          <div>
+            <button id="submitBtn" class="px-4 py-2 bg-green-600 rounded">
+              Submit Quiz
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- RESULTS -->
+      <div
+        id="screen-results"
+        class="hidden bg-gray-800 p-6 rounded-2xl shadow-2xl mt-6 text-center"
+      >
+        <h1 class="text-2xl font-bold mb-4">Quiz Results</h1>
+
+        <div class="grid grid-cols-3 gap-3 mb-4">
+          <div class="p-3 bg-gray-700 rounded">
+            <div class="text-sm text-gray-400">Total</div>
+            <div id="resTotal" class="text-lg"></div>
+          </div>
+          <div class="p-3 bg-gray-700 rounded">
+            <div class="text-sm text-gray-400">Correct</div>
+            <div id="resCorrect" class="text-lg text-green-400"></div>
+          </div>
+          <div class="p-3 bg-gray-700 rounded">
+            <div class="text-sm text-gray-400">Incorrect</div>
+            <div id="resIncorrect" class="text-lg text-red-400"></div>
+          </div>
+        </div>
+
+        <div class="mb-4">
+          <div class="text-sm text-gray-400">Score</div>
+          <div id="resPercent" class="text-2xl font-bold"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div class="bg-gray-700 rounded p-2 max-h-72 overflow-auto">
+            <table class="w-full text-sm">
+              <thead class="text-gray-300">
+                <tr>
+                  <th>#</th>
+                  <th>Question</th>
+                  <th>Your</th>
+                  <th>Correct</th>
+                  <th>Time(s)</th>
+                </tr>
+              </thead>
+              <tbody id="perQuestionTable" class="text-gray-200"></tbody>
+            </table>
+          </div>
+          <div class="space-y-3">
+            <div class="bg-gray-700 p-3 rounded">
+              <canvas id="pieChart" height="140"></canvas>
+            </div>
+            <div class="bg-gray-700 p-3 rounded">
+              <canvas id="timeBar" height="200"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex gap-2 justify-end mt-4">
+          <button id="retakeBtn" class="px-3 py-2 border rounded">
+            Retake
+          </button>
+          <button id="homeBtn" class="px-3 py-2 bg-blue-600 rounded">
+            Home
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- modular scripts: data -> timer -> results -> ui -> main -->
+    <script src="js/data.js" defer></script>
+    <script src="js/timer.js" defer></script>
+    <script src="js/results.js" defer></script>
+    <script src="js/ui.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

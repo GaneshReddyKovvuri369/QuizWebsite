@@ -1,0 +1,44 @@
+2025-11-15 18:46:33,528 [INFO] Using chromedriver 142.0.7444.162 (resolved driver for Chrome 142)
+2025-11-15 18:46:33,549 [INFO] Exporting webdriver.chrome.driver as C:\Users\ksgan\.cache\selenium\chromedriver\win64\142.0.7444.162\chromedriver.exe
+2025-11-15 18:46:35,574 [INFO] Test started at 2025-11-15T18:46:35.573019100
+2025-11-15 18:46:41,066 [INFO] Opened URL: http://127.0.0.1:5500/index.html
+2025-11-15 18:46:41,072 [INFO] Page title: Dynamic Quiz — Timer & Analysis
+2025-11-15 18:46:41,079 [INFO] Injected __quiz_map from page ALL_QUESTIONS
+2025-11-15 18:46:41,567 [INFO] Clicked Start Quiz
+2025-11-15 18:46:41,604 [INFO] Total questions detected: 10
+2025-11-15 18:46:41,649 [INFO] Q1: Which 19th-century movement sought to abolish slavery in the British Empire?
+2025-11-15 18:46:41,659 [INFO] Found 4 options
+2025-11-15 18:46:41,934 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 18:46:42,923 [INFO] Q2: What was the primary language of the Roman Empire?
+2025-11-15 18:46:42,933 [INFO] Found 4 options
+2025-11-15 18:46:43,202 [INFO] Selected correct option index 0 (from __quiz_map)
+2025-11-15 18:46:44,170 [INFO] Q3: Which dynasty unified China after the Warring States period?
+2025-11-15 18:46:44,177 [INFO] Found 4 options
+2025-11-15 18:46:44,435 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 18:46:45,418 [INFO] Q4: Which movement in India was led by Mahatma Gandhi aiming for non-cooperation and civil disobedience?
+2025-11-15 18:46:45,424 [INFO] Found 4 options
+2025-11-15 18:46:45,696 [INFO] Selected correct option index 3 (from __quiz_map)
+2025-11-15 18:46:46,684 [INFO] Q5: Which British monarch had the longest reign before Queen Elizabeth II?
+2025-11-15 18:46:46,691 [INFO] Found 4 options
+2025-11-15 18:46:46,946 [INFO] Selected correct option index 0 (from __quiz_map)
+2025-11-15 18:46:47,936 [INFO] Q6: Who led the Indian independence movement with nonviolent resistance?
+2025-11-15 18:46:47,943 [INFO] Found 4 options
+2025-11-15 18:46:48,195 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 18:46:49,156 [INFO] Q7: Which empire was ruled by Emperor Akbar?
+2025-11-15 18:46:49,161 [INFO] Found 4 options
+2025-11-15 18:46:49,407 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 18:46:50,387 [INFO] Q8: Which civilization built Machu Picchu?
+2025-11-15 18:46:50,397 [INFO] Found 4 options
+2025-11-15 18:46:50,655 [INFO] Selected correct option index 2 (from __quiz_map)
+2025-11-15 18:46:51,632 [INFO] Q9: Who was the British Prime Minister during most of World War II?
+2025-11-15 18:46:51,639 [INFO] Found 4 options
+2025-11-15 18:46:51,900 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 18:46:52,892 [INFO] Q10: Which century did the Renaissance begin in Europe?
+2025-11-15 18:46:52,901 [INFO] Found 4 options
+2025-11-15 18:46:53,163 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 18:46:54,306 [INFO] === Quiz Results ===
+2025-11-15 18:46:54,307 [INFO] Total: 10
+2025-11-15 18:46:54,307 [INFO] Correct: 10
+2025-11-15 18:46:54,307 [INFO] Incorrect: 0
+2025-11-15 18:46:54,307 [INFO] Percent: 100%
+2025-11-15 18:46:54,307 [INFO] Test finished at 2025-11-15T18:46:54.307977100

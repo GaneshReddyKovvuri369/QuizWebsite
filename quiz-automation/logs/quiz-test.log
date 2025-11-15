@@ -1,0 +1,132 @@
+2025-11-15 18:52:49 [INFO] Using chromedriver 142.0.7444.162 (resolved driver for Chrome 142)
+2025-11-15 18:52:49 [INFO] Exporting webdriver.chrome.driver as C:\Users\ksgan\.cache\selenium\chromedriver\win64\142.0.7444.162\chromedriver.exe
+2025-11-15 18:52:51 [INFO] Test started at 2025-11-15T18:52:51.485709300
+2025-11-15 18:52:52 [INFO] Opened URL: http://127.0.0.1:5500/index.html
+2025-11-15 18:52:52 [INFO] Page title: Dynamic Quiz — Timer & Analysis
+2025-11-15 18:52:52 [INFO] Injected __quiz_map from page ALL_QUESTIONS
+2025-11-15 18:52:52 [INFO] Clicked Start Quiz
+2025-11-15 18:52:52 [INFO] Total questions detected: 10
+2025-11-15 18:52:52 [INFO] Q1: Which dynasty unified China after the Warring States period?
+2025-11-15 18:52:52 [INFO] Found 4 options
+2025-11-15 18:52:53 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 18:52:54 [INFO] Q2: Which empire was ruled by Emperor Akbar?
+2025-11-15 18:52:54 [INFO] Found 4 options
+2025-11-15 18:52:54 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 18:52:55 [INFO] Q3: Who led the Indian independence movement with nonviolent resistance?
+2025-11-15 18:52:55 [INFO] Found 4 options
+2025-11-15 18:52:55 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 18:52:56 [INFO] Q4: Which 19th-century movement sought to abolish slavery in the British Empire?
+2025-11-15 18:52:56 [INFO] Found 4 options
+2025-11-15 18:52:56 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 18:52:57 [INFO] Q5: Who was the British Prime Minister during most of World War II?
+2025-11-15 18:52:57 [INFO] Found 4 options
+2025-11-15 18:52:58 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 18:52:59 [INFO] Q6: Which British monarch had the longest reign before Queen Elizabeth II?
+2025-11-15 18:52:59 [INFO] Found 4 options
+2025-11-15 18:52:59 [INFO] Selected correct option index 0 (from __quiz_map)
+2025-11-15 18:53:00 [INFO] Q7: Which century did the Renaissance begin in Europe?
+2025-11-15 18:53:00 [INFO] Found 4 options
+2025-11-15 18:53:00 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 18:53:01 [INFO] Q8: What was the primary language of the Roman Empire?
+2025-11-15 18:53:01 [INFO] Found 4 options
+2025-11-15 18:53:01 [INFO] Selected correct option index 0 (from __quiz_map)
+2025-11-15 18:53:02 [INFO] Q9: Which civilization built Machu Picchu?
+2025-11-15 18:53:02 [INFO] Found 4 options
+2025-11-15 18:53:03 [INFO] Selected correct option index 2 (from __quiz_map)
+2025-11-15 18:53:04 [INFO] Q10: Which movement in India was led by Mahatma Gandhi aiming for non-cooperation and civil disobedience?
+2025-11-15 18:53:04 [INFO] Found 4 options
+2025-11-15 18:53:04 [INFO] Selected correct option index 3 (from __quiz_map)
+2025-11-15 18:53:05 [INFO] === Quiz Results ===
+2025-11-15 18:53:05 [INFO] Total: 10
+2025-11-15 18:53:05 [INFO] Correct: 10
+2025-11-15 18:53:05 [INFO] Incorrect: 0
+2025-11-15 18:53:05 [INFO] Percent: 100%
+2025-11-15 18:53:05 [INFO] Test finished at 2025-11-15T18:53:05.526443200
+2025-11-15 19:02:42 [INFO] Using chromedriver 142.0.7444.162 (resolved driver for Chrome 142)
+2025-11-15 19:02:42 [INFO] Exporting webdriver.chrome.driver as C:\Users\ksgan\.cache\selenium\chromedriver\win64\142.0.7444.162\chromedriver.exe
+2025-11-15 19:02:44 [INFO] Test started at 2025-11-15T19:02:44.829367100
+2025-11-15 19:02:46 [INFO] Opened URL: http://127.0.0.1:5500/index.html
+2025-11-15 19:02:46 [INFO] Page title: Dynamic Quiz — Timer & Analysis
+2025-11-15 19:02:46 [INFO] Injected __quiz_map from page ALL_QUESTIONS
+2025-11-15 19:02:47 [INFO] Clicked Start Quiz
+2025-11-15 19:02:47 [INFO] Total questions detected: 10
+2025-11-15 19:02:47 [INFO] Q1: Which civilization built Machu Picchu?
+2025-11-15 19:02:47 [INFO] Found 4 options
+2025-11-15 19:02:47 [INFO] Selected correct option index 2 (from __quiz_map)
+2025-11-15 19:02:48 [INFO] Q2: Which dynasty unified China after the Warring States period?
+2025-11-15 19:02:48 [INFO] Found 4 options
+2025-11-15 19:02:48 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 19:02:50 [INFO] Q3: Who led the Indian independence movement with nonviolent resistance?
+2025-11-15 19:02:50 [INFO] Found 4 options
+2025-11-15 19:02:50 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 19:02:51 [INFO] Q4: Who was the British Prime Minister during most of World War II?
+2025-11-15 19:02:51 [INFO] Found 4 options
+2025-11-15 19:02:51 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 19:02:52 [INFO] Q5: The Bolshevik Revolution happened in which year?
+2025-11-15 19:02:52 [INFO] Found 4 options
+2025-11-15 19:02:53 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 19:02:54 [INFO] Q6: Which empire was ruled by Emperor Akbar?
+2025-11-15 19:02:54 [INFO] Found 4 options
+2025-11-15 19:02:54 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 19:02:55 [INFO] Q7: Which century did the Renaissance begin in Europe?
+2025-11-15 19:02:55 [INFO] Found 4 options
+2025-11-15 19:02:55 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 19:02:57 [INFO] Q8: Which British monarch had the longest reign before Queen Elizabeth II?
+2025-11-15 19:02:57 [INFO] Found 4 options
+2025-11-15 19:02:57 [INFO] Selected correct option index 0 (from __quiz_map)
+2025-11-15 19:02:58 [INFO] Q9: Which 19th-century movement sought to abolish slavery in the British Empire?
+2025-11-15 19:02:58 [INFO] Found 4 options
+2025-11-15 19:02:58 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 19:02:59 [INFO] Q10: Which movement in India was led by Mahatma Gandhi aiming for non-cooperation and civil disobedience?
+2025-11-15 19:02:59 [INFO] Found 4 options
+2025-11-15 19:03:00 [INFO] Selected correct option index 3 (from __quiz_map)
+2025-11-15 19:03:01 [INFO] === Quiz Results ===
+2025-11-15 19:03:01 [INFO] Total: 10
+2025-11-15 19:03:01 [INFO] Correct: 10
+2025-11-15 19:03:01 [INFO] Incorrect: 0
+2025-11-15 19:03:01 [INFO] Percent: 100%
+2025-11-15 19:03:01 [INFO] Test finished at 2025-11-15T19:03:01.489466300
+2025-11-15 20:16:26 [INFO] Using chromedriver 142.0.7444.162 (resolved driver for Chrome 142)
+2025-11-15 20:16:26 [INFO] Exporting webdriver.chrome.driver as C:\Users\ksgan\.cache\selenium\chromedriver\win64\142.0.7444.162\chromedriver.exe
+2025-11-15 20:16:28 [INFO] Test started at 2025-11-15T20:16:28.513191900
+2025-11-15 20:16:29 [INFO] Opened URL: http://127.0.0.1:5500/index.html
+2025-11-15 20:16:30 [INFO] Page title: Dynamic Quiz — Timer & Analysis
+2025-11-15 20:16:30 [INFO] Injected __quiz_map from page ALL_QUESTIONS
+2025-11-15 20:16:30 [INFO] Clicked Start Quiz
+2025-11-15 20:16:30 [INFO] Total questions detected: 10
+2025-11-15 20:16:30 [INFO] Q1: What was the primary language of the Roman Empire?
+2025-11-15 20:16:30 [INFO] Found 4 options
+2025-11-15 20:16:30 [INFO] Selected correct option index 0 (from __quiz_map)
+2025-11-15 20:16:32 [INFO] Q2: Which 19th-century movement sought to abolish slavery in the British Empire?
+2025-11-15 20:16:32 [INFO] Found 4 options
+2025-11-15 20:16:32 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 20:16:33 [INFO] Q3: Which British monarch had the longest reign before Queen Elizabeth II?
+2025-11-15 20:16:33 [INFO] Found 4 options
+2025-11-15 20:16:33 [INFO] Selected correct option index 0 (from __quiz_map)
+2025-11-15 20:16:34 [INFO] Q4: The Bolshevik Revolution happened in which year?
+2025-11-15 20:16:34 [INFO] Found 4 options
+2025-11-15 20:16:34 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 20:16:35 [INFO] Q5: Which movement in India was led by Mahatma Gandhi aiming for non-cooperation and civil disobedience?
+2025-11-15 20:16:35 [INFO] Found 4 options
+2025-11-15 20:16:36 [INFO] Selected correct option index 3 (from __quiz_map)
+2025-11-15 20:16:37 [INFO] Q6: Which empire was ruled by Emperor Akbar?
+2025-11-15 20:16:37 [INFO] Found 4 options
+2025-11-15 20:16:37 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 20:16:38 [INFO] Q7: Which century did the Renaissance begin in Europe?
+2025-11-15 20:16:38 [INFO] Found 4 options
+2025-11-15 20:16:38 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 20:16:39 [INFO] Q8: Who led the Indian independence movement with nonviolent resistance?
+2025-11-15 20:16:39 [INFO] Found 4 options
+2025-11-15 20:16:39 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 20:16:40 [INFO] Q9: Which civilization built Machu Picchu?
+2025-11-15 20:16:40 [INFO] Found 4 options
+2025-11-15 20:16:41 [INFO] Selected correct option index 2 (from __quiz_map)
+2025-11-15 20:16:42 [INFO] Q10: Which dynasty unified China after the Warring States period?
+2025-11-15 20:16:42 [INFO] Found 4 options
+2025-11-15 20:16:42 [INFO] Selected correct option index 1 (from __quiz_map)
+2025-11-15 20:16:43 [INFO] === Quiz Results ===
+2025-11-15 20:16:43 [INFO] Total: 10
+2025-11-15 20:16:43 [INFO] Correct: 10
+2025-11-15 20:16:43 [INFO] Incorrect: 0
+2025-11-15 20:16:43 [INFO] Percent: 100%
+2025-11-15 20:16:43 [INFO] Test finished at 2025-11-15T20:16:43.779435600

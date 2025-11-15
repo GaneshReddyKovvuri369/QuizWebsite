@@ -1,0 +1,19 @@
+:root {
+  --bg: #071630;
+  --muted: #94a3b8;
+  --accent: #06b6d4;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: Inter, system-ui, Segoe UI, Roboto, Arial;
+  background: linear-gradient(180deg, var(--bg), #0b2440);
+  color: #e6eef6;
+}
+.timer-bar {
+  transition: width 0.2s linear;
+}
+.option-selected {
+  box-shadow: 0 8px 24px rgba(2, 6, 23, 0.6);
+}
